@@ -198,21 +198,21 @@ else:
 
       if st.form_submit_button("💾 Save Bill", use_container_width=True):
         if item.strip():
-          date_str = str(bill_date)
-          store_name = store.strip() if store.strip() else "Not Specified"
+          Date_str = str(bill_date)
+          Store_name = store.strip() if store.strip() else "Not Specified"
           add_bill(
               st.session_state.user_id,
-              date_str,
-              store_name,
-              item.strip(),
-              category,
-              qty,
-              unit_price,
+              Date_str,
+              Store_name,
+              Item.strip(),
+              Category,
+              Qty,
+              Unit_price,
           )
           save_bill_to_csv(
-              date_str, store_name, item.strip(), category, qty, unit_price
+              Date_str, Store_name, Item.strip(), Category, Qty, Unit_price
           )
-          st.success(f"'{item.strip()}' Bill has been saved!!")
+          st.success(f"'{Item.strip()}' Bill has been saved!!")
         else:
           st.warning("The item's name is neccessary")
 
