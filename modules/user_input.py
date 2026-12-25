@@ -4,7 +4,7 @@ from pathlib import Path
 CSV_PATH = Path("data/bills.csv")
 
 
-def save_bill_to_csv(date, store, item, category, qty, unit_price):
+def save_bill_to_csv(Date, Store, Item, Category, Qty, Unit_price):
   CSV_PATH.parent.mkdir(exist_ok=True)
   file_exists = CSV_PATH.exists()
 
@@ -12,4 +12,4 @@ def save_bill_to_csv(date, store, item, category, qty, unit_price):
     writer = csv.writer(file)
     if not file_exists:
       writer.writerow(["Date", "Store", "Item", "Category", "Qty", "Unit_price"])
-    writer.writerow([date, store, item, category, qty, unit_price])
+    writer.writerow([Date, Store, Item, Category, Qty, Unit_price])
