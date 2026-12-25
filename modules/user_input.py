@@ -11,5 +11,5 @@ def save_bill_to_csv(date, store, item, category, qty, unit_price):
   with open(CSV_PATH, mode="a", newline="", encoding="utf-8") as file:
     writer = csv.writer(file)
     if not file_exists:
-      writer.writerow(["date", "store", "item", "category", "qty", "unit_price"])
+      writer.writerow(["Date", "Store", "Item", "Category", "Qty", "Unit_price"])
     writer.writerow([date, store, item, category, qty, unit_price])
