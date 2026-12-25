@@ -4,8 +4,8 @@ import numpy as np
 def get_stats(df):
   totals = df["total"].to_numpy()
   return {
-      "Total": float(np.sum(totals)),
-      "Average": round(float(np.mean(totals)), 2),
-      "Max": float(np.max(totals)),
-      "Min": float(np.min(totals)),
+      "total": float(np.sum(totals)),
+      "average": round(float(np.mean(totals)), 2),
+      "max": float(np.max(totals)),
+      "min": float(np.min(totals)),
   }
